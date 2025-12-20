@@ -3,10 +3,7 @@ import 'dart:io';
 import 'package:http/http.dart' as http;
 
 class ApiService {
-  // Use 10.0.2.2 for Android Emulator, localhost for iOS Simulator
-  final String baseUrl = Platform.isAndroid
-      ? 'http://192.168.29.56:4500/api/nyaya'
-      : 'http://localhost:4500/api/nyaya';
+  final String baseUrl = 'https://dev.finvesco.com/api/nyaya';
 
   Future<Map<String, dynamic>> login(String email, String password) async {
     print("Email: $email, Password: $password"); // Debug print
